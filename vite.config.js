@@ -6,7 +6,9 @@ export default defineConfig({
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
-  },s
+  },
   plugins: [react()],
-  base: '/',
+  base: process.env.GITHUB_ACTIONS
+    ? '/my-react-app/'
+    : '/',
 })
