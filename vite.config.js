@@ -8,7 +8,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base: process.env.GITHUB_ACTIONS
-    ? '/my-react-app/'
-    : '/',
+  base: '/',
 })
